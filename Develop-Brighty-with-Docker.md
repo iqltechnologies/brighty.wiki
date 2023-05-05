@@ -7,7 +7,7 @@
 
 5. Access MySQL database from PhpMyAdmin at `http://localhost:81/` using following credentials:
 
-username: `brighty_user` or `root`
+username: `brighty_user` or `root`  
 password: `BrightyP`
 
 
